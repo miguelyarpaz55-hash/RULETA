@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruleta de Halloween</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="pointer"></div>
+
+        <canvas id="wheel"></canvas>
+
+        <button id="spin-btn">🎃 GIRAR RULETA TERRORÍFICA 🎃</button>
+
+        <div id="final-result"></div>
+
+        <!-- Audios REEMPLAZADOS (estos SÍ funcionan) -->
+        <audio id="sound-spin" src="https://cdn.freesound.org/previews/527/527645_3789673-lq.mp3"></audio>
+        <audio id="sound-win" src="https://cdn.freesound.org/previews/341/341695_5121236-lq.mp3"></audio>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
